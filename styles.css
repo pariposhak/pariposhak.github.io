@@ -344,9 +344,13 @@ h3 {
 .product-grid {
   display: grid;
   gap: 1.15rem;
+  align-items: stretch;
 }
 
 .product-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -367,6 +371,9 @@ h3 {
 }
 
 .product-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
   padding: 1.05rem 1.05rem 1.2rem;
 }
 
@@ -410,6 +417,11 @@ h3 {
   margin: 0.9rem 0 0;
   font-weight: 700;
   color: var(--burgundy);
+}
+
+.product-card .product-facts {
+  margin-top: auto;
+  padding-top: 0.9rem;
 }
 
 .fact-strip {
