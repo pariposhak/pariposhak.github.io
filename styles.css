@@ -302,20 +302,8 @@ h3 {
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 0.65rem;
-}
-
-.hero-preview li {
-  grid-column: span 2;
-}
-
-.hero-preview li:nth-child(4) {
-  grid-column: 2 / span 2;
-}
-
-.hero-preview li:nth-child(5) {
-  grid-column: 4 / span 2;
 }
 
 .hero-preview a {
@@ -706,20 +694,8 @@ h3 {
 
 .guide-product-row {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 0.65rem;
-}
-
-.guide-product-row a {
-  grid-column: span 2;
-}
-
-.guide-product-row a:nth-child(4) {
-  grid-column: 2 / span 2;
-}
-
-.guide-product-row a:nth-child(5) {
-  grid-column: 4 / span 2;
 }
 
 .guide-product-row a {
@@ -888,16 +864,7 @@ h3 {
 
   .hero-preview,
   .guide-product-row {
-    grid-template-columns: repeat(5, 1fr);
-  }
-
-  .hero-preview li,
-  .hero-preview li:nth-child(4),
-  .hero-preview li:nth-child(5),
-  .guide-product-row a,
-  .guide-product-row a:nth-child(4),
-  .guide-product-row a:nth-child(5) {
-    grid-column: auto;
+    grid-template-columns: repeat(3, 1fr);
   }
 
   .product-grid,
@@ -905,12 +872,6 @@ h3 {
   .guide-grid,
   .guide-cards {
     grid-template-columns: repeat(2, 1fr);
-  }
-
-  .product-grid .product-card:last-child:nth-child(odd) {
-    grid-column: 1 / -1;
-    width: min(100%, calc(50% - 0.575rem));
-    justify-self: center;
   }
 
   .occasion-block {
@@ -937,26 +898,13 @@ h3 {
 }
 
 @media (min-width: 1024px) {
-  .product-grid {
+  .hero-preview,
+  .guide-product-row {
     grid-template-columns: repeat(6, 1fr);
   }
 
-  .product-grid .product-card {
-    grid-column: span 2;
-  }
-
-  .product-grid .product-card:last-child:nth-child(odd) {
-    grid-column: span 2;
-    width: auto;
-    justify-self: stretch;
-  }
-
-  .product-grid .product-card:nth-child(4) {
-    grid-column: 2 / span 2;
-  }
-
-  .product-grid .product-card:nth-child(5) {
-    grid-column: 4 / span 2;
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
   }
 
   .fact-strip {
