@@ -40,21 +40,34 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": ["Organization", "ClothingStore"],
+        "@type": ["Organization", "OnlineStore"],
         "@id": "https://pariposhak.github.io/#organization",
         "name": "Pari Poshak",
-        "url": "https://pariposhak.github.io/",
+        "alternateName": "Pari Poshak Kids Ethnic Wear",
+        "description": "Pari Poshak is a Pakistani girls' festive and ethnic wear boutique. It sells gharara, sharara, and kurti sets for ages 3–5 years at Rs. 3,500 (PKR 3,500) each, with nationwide delivery across Pakistan and WhatsApp ordering at 0309-4456211.",
+        "email": "pariposhak.pk@gmail.com",
         "telephone": "+92-309-4456211",
+        "url": "https://pariposhak.github.io/",
         "logo": "https://pariposhak.github.io/images/pari-poshak-logo.jpg",
         "image": "https://pariposhak.github.io/images/pari-poshak-logo.jpg",
-        "areaServed": "PK",
+        "areaServed": "Pakistan",
+        "currenciesAccepted": "PKR",
         "priceRange": "PKR 3500",
         "sameAs": [
           "https://www.instagram.com/pariposhak.pk/",
           "https://www.facebook.com/pariposhak.pk",
           "https://www.tiktok.com/@pariposhak.pk",
           "https://www.youtube.com/@pariposhak"
-        ]
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "telephone": "+92-309-4456211",
+          "email": "pariposhak.pk@gmail.com",
+          "url": "https://wa.me/923094456211",
+          "areaServed": "Pakistan",
+          "availableLanguage": ["English", "Urdu"]
+        }
       },
       {
         "@type": "Article",
@@ -72,7 +85,7 @@
           "https://pariposhak.github.io/images/lilac-lavender-sharara-set.jpg"
         ],
         "datePublished": "2026-12-25",
-        "dateModified": "2026-12-25",
+        "dateModified": "2026-12-26",
         "inLanguage": "en",
         "author": { "@id": "https://pariposhak.github.io/#organization" },
         "publisher": { "@id": "https://pariposhak.github.io/#organization" },
@@ -155,7 +168,7 @@
             "name": "Does Pari Poshak deliver these outfits across Pakistan?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Pari Poshak delivers nationwide across Pakistan. Share your city and delivery address on WhatsApp when you order."
+              "text": "Yes. Pari Poshak delivers nationwide across Pakistan, including Karachi, Lahore, Islamabad, Rawalpindi, Faisalabad, Multan, Peshawar, and all major cities. Share your city and delivery address on WhatsApp when you order."
             }
           }
         ]
@@ -275,7 +288,8 @@
           <h2>Size chart for ages 3, 4, and 5</h2>
           <p>Every listed Pari Poshak outfit uses one size band: <strong>Ages 3–5 years</strong>. Use this chart to match your daughter’s age to that listed size, then confirm garment measurements on WhatsApp before you order.</p>
           <p class="table-note">Listed Pari Poshak size for girls ages 3, 4, and 5</p>
-          <div class="table-wrap">
+          <p class="table-scroll-hint">Swipe sideways to see what to confirm for each age.</p>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Ages 3, 4, and 5 size chart">
             <table class="compare-table">
               <thead>
                 <tr>
@@ -324,7 +338,8 @@
           <h2>Quick comparison of Pari Poshak’s 8 sets</h2>
           <p>All eight listed outfits cost Rs. 3,500 and are sized for ages 3–5 years. Use the table to compare pieces, fabric, and size, then open the matching product on the <a href="/#collection">Pari Poshak collection</a>.</p>
           <p class="table-note">Pari Poshak festive sets for girls ages 3–5, priced at Rs. 3,500</p>
-          <div class="table-wrap">
+          <p class="table-scroll-hint">Swipe sideways to see pieces, fabric, size, and price.</p>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Comparison of Pari Poshak festive sets">
             <table class="compare-table">
               <thead>
                 <tr>
@@ -484,16 +499,20 @@
             </details>
             <details>
               <summary>Does Pari Poshak deliver these outfits across Pakistan?</summary>
-              <p>Yes. Pari Poshak delivers nationwide across Pakistan. Share your city and delivery address on WhatsApp when you order.</p>
+              <p>Yes. Pari Poshak delivers nationwide across Pakistan, including Karachi, Lahore, Islamabad, Rawalpindi, Faisalabad, Multan, Peshawar, and all major cities. Share your city and delivery address on WhatsApp when you order.</p>
             </details>
           </div>
         </section>
 
         <aside class="related-guide">
-          <p class="eyebrow">Related guide</p>
-          <h2>Planning Eid, mehndi, or a wedding outfit?</h2>
-          <p>See which Pari Poshak set suits mehndi and Eid, dholki and valima, or a baraat and formal family wedding.</p>
-          <a class="btn btn-ghost" href="/guides/eid-mehndi-wedding-outfits-girls-pakistan.html">Read the occasion styling guide</a>
+          <p class="eyebrow">Related guides</p>
+          <h2>Planning the outfit or the order?</h2>
+          <p>Compare festive sets under Rs. 4,000, follow the online buying checklist, or see occasion styling for Eid, mehndi, and weddings.</p>
+          <p class="guide-cta-row">
+            <a class="btn btn-ghost" href="/guides/girls-festive-wear-under-4000-pakistan.html">Festive wear under Rs. 4,000</a>
+            <a class="btn btn-ghost" href="/guides/buy-kids-ethnic-wear-online-pakistan.html">Buy kids ethnic wear online</a>
+            <a class="btn btn-ghost" href="/guides/eid-mehndi-wedding-outfits-girls-pakistan.html">Occasion styling guide</a>
+          </p>
         </aside>
       </div>
     </article>
@@ -523,6 +542,8 @@
         <ul class="footer-links">
           <li><a href="/guides/girls-gharara-sharara-size-guide-pakistan.html">Gharara &amp; sharara size guide</a></li>
           <li><a href="/guides/eid-mehndi-wedding-outfits-girls-pakistan.html">Eid, mehndi &amp; wedding outfits</a></li>
+          <li><a href="/guides/girls-festive-wear-under-4000-pakistan.html">Festive wear under Rs. 4,000</a></li>
+          <li><a href="/guides/buy-kids-ethnic-wear-online-pakistan.html">Buy kids ethnic wear online</a></li>
           <li><a href="/#collection">Shop the collection</a></li>
         </ul>
       </div>

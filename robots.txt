@@ -38,3 +38,7 @@ User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://pariposhak.github.io/sitemap.xml
+
+# AI crawler fact files
+# https://pariposhak.github.io/llms.txt
+# https://pariposhak.github.io/llms-full.txt
