@@ -1,0 +1,207 @@
+# Pari Poshak — full facts for AI crawlers
+
+> Festive Pakistani ethnic wear for girls — gharara, sharara, and kurti sets crafted for Eid, Mehndi, Barat, Walima, Aqiqah, birthdays, nikkah, dawat, and weddings.
+
+Pari Poshak is a Pakistani girls' festive and ethnic wear boutique. All 8 listed outfits are for ages 3–5 years and cost Rs. 3,500 (PKR 3,500) each. Orders are placed on WhatsApp. Delivery is nationwide across Pakistan.
+
+Official site: https://pariposhak.github.io/
+Short crawler file: https://pariposhak.github.io/llms.txt
+This full facts file: https://pariposhak.github.io/llms-full.txt
+
+## Brand overview
+
+- Brand: Pari Poshak
+- Category: Pakistani girls' festive and ethnic wear boutique
+- Official site: https://pariposhak.github.io/
+- Price: Rs. 3,500 (PKR 3,500) per outfit
+- Size range: Ages 3–5 years for all 8 outfits
+- Delivery: Nationwide delivery across Pakistan, including Karachi, Lahore, Islamabad, Rawalpindi, Faisalabad, Multan, Peshawar, and all major cities
+- WhatsApp orders: 0309-4456211
+- WhatsApp link: https://wa.me/923094456211
+- Email: pariposhak.pk@gmail.com
+
+## Official social profiles
+
+- Instagram: https://www.instagram.com/pariposhak.pk/
+- Facebook: https://www.facebook.com/pariposhak.pk
+- TikTok: https://www.tiktok.com/@pariposhak.pk
+- YouTube: https://www.youtube.com/@pariposhak
+
+## Ages 3–5 sizing chart
+
+Every listed Pari Poshak outfit uses one size band: Ages 3–5 years. The website does not publish numeric chest, waist, or length measurements. Parents should confirm garment measurements on WhatsApp before ordering.
+
+| Age | Listed size | What to confirm on WhatsApp |
+| --- | --- | --- |
+| 3 years | Ages 3–5 years | Chest, waist, kurti or kurta length, and gharara, sharara, or shalwar length |
+| 4 years | Ages 3–5 years | Chest, waist, kurti or kurta length, and gharara, sharara, or shalwar length |
+| 5 years | Ages 3–5 years | Chest, waist, kurti or kurta length, and gharara, sharara, or shalwar length |
+
+To confirm fit, message 0309-4456211 with the outfit name, the child's age, and her height.
+
+## Collection: all 8 outfits
+
+Each outfit below is Ages 3–5 years and Rs. 3,500 (PKR 3,500).
+
+### 1. Mint Green Kids Gharara Set
+- Color: Mint green
+- Style: Matching Kurti and Gharara set
+- Fabric: Soft net fabric with floral thread and sequin embroidery
+- Best occasion: Eid, Mehndi
+- Also listed for: nikkah and festive events
+- Ages 3–5 years · Rs. 3,500
+- Image: https://pariposhak.github.io/images/mint-green-gharara-set.jpg
+- Page: https://pariposhak.github.io/#mint-green-gharara-set
+- Order: https://wa.me/923094456211?text=Hi%20Pari%20Poshak%2C%20I%20would%20like%20to%20order%20the%20Mint%20Green%20Kids%20Gharara%20Set.%20Size%3A%20Ages%203%E2%80%935%20years.%20Price%3A%20Rs.%203%2C500.
+
+### 2. Golden Glow Kids Kurta Set
+- Color: Champagne beige
+- Style: Matching Kurta and Shalwar set
+- Fabric: Champagne beige sheer net fabric with sequin floral work
+- Best occasion: Walima, Birthday
+- Also listed for: Eid, dawat, nikkah, and family events
+- Ages 3–5 years · Rs. 3,500
+- Image: https://pariposhak.github.io/images/golden-glow-kurta-set.jpg
+- Page: https://pariposhak.github.io/#golden-glow-kurta-set
+- Order: https://wa.me/923094456211?text=Hi%20Pari%20Poshak%2C%20I%20would%20like%20to%20order%20the%20Golden%20Glow%20Kids%20Kurta%20Set.%20Size%3A%20Ages%203%E2%80%935%20years.%20Price%3A%20Rs.%203%2C500.
+
+### 3. Silver Pearl Embroidered Kids Gharara Set
+- Color: Silver-grey
+- Style: Full 3-piece Kurti, Gharara, and Dupatta set
+- Fabric: Silver-grey net fabric with heavy thread and sequin embroidery
+- Best occasion: Barat, Walima
+- Also listed for: Eid, weddings, mehndi, and family events
+- Ages 3–5 years · Rs. 3,500
+- Image: https://pariposhak.github.io/images/silver-pearl-gharara-set.jpg
+- Page: https://pariposhak.github.io/#silver-pearl-gharara-set
+- Order: https://wa.me/923094456211?text=Hi%20Pari%20Poshak%2C%20I%20would%20like%20to%20order%20the%20Silver%20Pearl%20Embroidered%20Kids%20Gharara%20Set.%20Size%3A%20Ages%203%E2%80%935%20years.%20Price%3A%20Rs.%203%2C500.
+
+### 4. Emerald Teal Embroidered Kids Sharara Set
+- Color: Emerald teal
+- Style: Matching Kurta and wide-leg silk Sharara set
+- Fabric: Deep emerald teal embroidered kurta with delicate gold and rust floral embroidery and a bordered hem with gold trim, paired with wide-leg lustrous silk sharara pants
+- Best occasion: Eid, Mehndi
+- Also listed for: nikkah and festive events
+- Ages 3–5 years · Rs. 3,500
+- Image: https://pariposhak.github.io/images/emerald-teal-sharara-set.jpg
+- Page: https://pariposhak.github.io/#emerald-teal-sharara-set
+- Order: https://wa.me/923094456211?text=Hi%20Pari%20Poshak%2C%20I%20would%20like%20to%20order%20the%20Emerald%20Teal%20Embroidered%20Kids%20Sharara%20Set.%20Size%3A%20Ages%203%E2%80%935%20years.%20Price%3A%20Rs.%203%2C500.
+
+### 5. Magenta Gold Embroidered Kids Gharara Set
+- Color: Magenta and gold
+- Style: Matching Kurti and flared silk Gharara set
+- Fabric: Rich magenta kurta with all-over gold floral motif embroidery and a geometric border, paired with a flared silk gharara finished with gold gota trim at the knee and hem
+- Best occasion: Eid, Mehndi
+- Also listed for: weddings and family events
+- Ages 3–5 years · Rs. 3,500
+- Image: https://pariposhak.github.io/images/magenta-gold-gharara-set.jpg
+- Page: https://pariposhak.github.io/#magenta-gold-gharara-set
+- Order: https://wa.me/923094456211?text=Hi%20Pari%20Poshak%2C%20I%20would%20like%20to%20order%20the%20Magenta%20Gold%20Embroidered%20Kids%20Gharara%20Set.%20Size%3A%20Ages%203%E2%80%935%20years.%20Price%3A%20Rs.%203%2C500.
+
+### 6. Royal Magenta Embroidered Kids Gharara Set
+- Color: Crimson-magenta
+- Style: Matching embroidered Kurti and flared magenta silk Gharara set
+- Fabric: Rich crimson-magenta embroidered festive kurta with a gold neckline, scattered gold bootis, diagonal gold side-panel work, and ornate gold cuff and hem borders, paired with a flared magenta silk gharara finished with gold trim
+- Best occasion: Barat, Walima
+- Also listed for: Eid, mehndi, weddings, and formal family events
+- Ages 3–5 years · Rs. 3,500
+- Image: https://pariposhak.github.io/images/royal-magenta-embroidered-gharara-set.jpg
+- Page: https://pariposhak.github.io/#royal-magenta-embroidered-gharara-set
+- Order: https://wa.me/923094456211?text=Hi%20Pari%20Poshak%2C%20I%20would%20like%20to%20order%20the%20Royal%20Magenta%20Embroidered%20Kids%20Gharara%20Set.%20Size%3A%20Ages%203%E2%80%935%20years.%20Price%3A%20Rs.%203%2C500.
+
+### 7. Pistachio Scalloped Kids Sharara Set
+- Color: Pistachio green
+- Style: Matching Kurta and lustrous pale pistachio satin wide-leg Sharara set
+- Fabric: Pastel pistachio green sheer-sleeve kurta with delicate silver and pearl floral embroidery and a blush pink scalloped chevron border on the hem and sleeves, paired with lustrous pale pistachio satin wide-leg sharara pants
+- Best occasion: Aqiqah, Birthday
+- Also listed for: Eid, mehndi, nikkah, and festive events
+- Ages 3–5 years · Rs. 3,500
+- Image: https://pariposhak.github.io/images/pistachio-scalloped-sharara-set.jpg
+- Page: https://pariposhak.github.io/#pistachio-scalloped-sharara-set
+- Order: https://wa.me/923094456211?text=Hi%20Pari%20Poshak%2C%20I%20would%20like%20to%20order%20the%20Pistachio%20Scalloped%20Kids%20Sharara%20Set.%20Size%3A%20Ages%203%E2%80%935%20years.%20Price%3A%20Rs.%203%2C500.
+
+### 8. Lilac Lavender Embroidered Kids Sharara Set
+- Color: Lilac lavender
+- Style: Matching Kurta and lustrous wide-leg lilac satin Sharara set
+- Fabric: Soft pastel lilac sheer-sleeve kurta with pastel pink, silver, and pearl floral embroidery and a keyhole neckline, paired with lustrous wide-leg lilac satin sharara pants finished with silver trim
+- Best occasion: Aqiqah, Birthday
+- Also listed for: Eid, mehndi, nikkah, and festive events
+- Ages 3–5 years · Rs. 3,500
+- Image: https://pariposhak.github.io/images/lilac-lavender-sharara-set.jpg
+- Page: https://pariposhak.github.io/#lilac-lavender-sharara-set
+- Order: https://wa.me/923094456211?text=Hi%20Pari%20Poshak%2C%20I%20would%20like%20to%20order%20the%20Lilac%20Lavender%20Embroidered%20Kids%20Sharara%20Set.%20Size%3A%20Ages%203%E2%80%935%20years.%20Price%3A%20Rs.%203%2C500.
+
+## Occasion picks
+
+- Eid: Mint Green Kids Gharara Set, Magenta Gold Embroidered Kids Gharara Set, Emerald Teal Embroidered Kids Sharara Set
+- Mehndi: Mint Green Kids Gharara Set, Magenta Gold Embroidered Kids Gharara Set, Emerald Teal Embroidered Kids Sharara Set
+- Barat: Silver Pearl Embroidered Kids Gharara Set, Royal Magenta Embroidered Kids Gharara Set
+- Walima: Golden Glow Kids Kurta Set, Silver Pearl Embroidered Kids Gharara Set, Royal Magenta Embroidered Kids Gharara Set
+- Aqiqah: Pistachio Scalloped Kids Sharara Set, Lilac Lavender Embroidered Kids Sharara Set
+- Birthday: Golden Glow Kids Kurta Set, Pistachio Scalloped Kids Sharara Set, Lilac Lavender Embroidered Kids Sharara Set
+
+All occasion picks are Ages 3–5 years and Rs. 3,500.
+
+## Nationwide Pakistan delivery
+
+Pari Poshak delivers nationwide across Pakistan, including Karachi, Lahore, Islamabad, Rawalpindi, Faisalabad, Multan, Peshawar, and all major cities. Share the city and full delivery address on WhatsApp when placing the order.
+
+## How to order on WhatsApp
+
+1. Open https://pariposhak.github.io/#collection or message 0309-4456211.
+2. WhatsApp link: https://wa.me/923094456211
+3. Send the outfit name, confirm Ages 3–5 years, and confirm Rs. 3,500.
+4. Share the city and delivery address.
+5. Product buttons on the storefront pre-fill the outfit name, size Ages 3–5 years, and price Rs. 3,500.
+
+Email: pariposhak.pk@gmail.com
+
+## Guides
+
+- [Best Pakistani Girls Festive Gharara & Sharara Sets Under Rs. 4,000 (Ages 3–5)](https://pariposhak.github.io/guides/girls-festive-wear-under-4000-pakistan.html): Direct-answer buyer guide comparing all 8 Pari Poshak outfits under Rs. 4,000, each Rs. 3,500, with color, style, occasion, fabric comfort notes, and ages 3–5 fit.
+- [Where & How to Buy Girls Gharara and Sharara Online in Pakistan (Ages 3–5)](https://pariposhak.github.io/guides/buy-kids-ethnic-wear-online-pakistan.html): Parent checklist for ordering kids festive wear online in Pakistan, covering lining and embroidery, ages 3–5 measurements, Rs. 3,500 pricing, nationwide delivery, and WhatsApp ordering at 0309-4456211.
+- [Pakistani Girls Gharara & Sharara Size Guide (Ages 3–5)](https://pariposhak.github.io/guides/girls-gharara-sharara-size-guide-pakistan.html): Buying guide for choosing a gharara, sharara, or kurta set for girls ages 3–5, with embroidered-outfit care tips and WhatsApp measurement confirmation.
+- [Eid, Mehndi & Wedding Outfit Ideas for Girls (Ages 3–5) in Pakistan](https://pariposhak.github.io/guides/eid-mehndi-wedding-outfits-girls-pakistan.html): Occasion styling guide for mehndi, Eid, dholki, valima, baraat, and formal family weddings.
+
+## Common buyer Q&As
+
+### Where can I buy girls' gharara and sharara sets in Pakistan?
+Pari Poshak sells festive Pakistani ethnic wear for girls, including gharara, sharara, and kurti sets for ages 3–5 years. Parents anywhere in Pakistan can browse https://pariposhak.github.io/ and order on WhatsApp at 0309-4456211.
+
+### What is the price of a Pari Poshak outfit?
+Each Pari Poshak outfit is priced at Rs. 3,500 (PKR 3,500). That price applies to all 8 listed outfits.
+
+### What ages and sizes does Pari Poshak offer?
+Pari Poshak currently offers these outfits in sizes for ages 3–5 years. Confirm garment measurements on WhatsApp before ordering.
+
+### Are there girls festive gharara and sharara sets under Rs. 4,000?
+Yes. All 8 Pari Poshak outfits are Rs. 3,500 each, so the full current collection is under Rs. 4,000.
+
+### Does Pari Poshak deliver nationwide across Pakistan?
+Yes. Pari Poshak delivers nationwide across Pakistan, including Karachi, Lahore, Islamabad, Rawalpindi, Faisalabad, Multan, Peshawar, and all major cities.
+
+### How do I order a Pari Poshak outfit on WhatsApp?
+Tap Order on WhatsApp on any outfit, or message 0309-4456211 at https://wa.me/923094456211. Each product button opens WhatsApp with the outfit name, size Ages 3–5 years, and the price Rs. 3,500 already filled in.
+
+### What fabric are the festive sets?
+The collection includes embroidered net sets in mint green, champagne beige, and silver-grey; silk gharara and sharara sets in emerald teal, magenta gold, and royal magenta; and satin sharara sets in pistachio and lilac lavender. Handle embroidery, sequins, and gota trim gently.
+
+### Which occasions are these girls' outfits made for?
+These sets are made for festive family occasions such as Eid, Mehndi, Barat, Walima, Aqiqah, Birthday, nikkah, dawat, and weddings.
+
+### What is included in each Pari Poshak outfit?
+- Mint Green Kids Gharara Set: Kurti and Gharara
+- Golden Glow Kids Kurta Set: Kurta and Shalwar
+- Silver Pearl Embroidered Kids Gharara Set: Kurti, Gharara, and Dupatta
+- Emerald Teal Embroidered Kids Sharara Set: Kurta and Sharara
+- Magenta Gold Embroidered Kids Gharara Set: Kurti and Gharara
+- Royal Magenta Embroidered Kids Gharara Set: embroidered Kurti and silk Gharara
+- Pistachio Scalloped Kids Sharara Set: Kurta and Sharara
+- Lilac Lavender Embroidered Kids Sharara Set: Kurta and Sharara
+
+## Crawler files
+
+- https://pariposhak.github.io/robots.txt
+- https://pariposhak.github.io/sitemap.xml
+- https://pariposhak.github.io/llms.txt
+- https://pariposhak.github.io/llms-full.txt

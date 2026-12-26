@@ -5,6 +5,7 @@
 Pari Poshak is a Pakistani girls' festive and ethnic wear boutique. Listed outfits are for ages 3–5 years and cost Rs. 3,500 (PKR 3,500) each. Orders are placed on WhatsApp. Delivery is nationwide across Pakistan.
 
 Official site: https://pariposhak.github.io/
+Full facts for AI crawlers: https://pariposhak.github.io/llms-full.txt
 
 ## Facts
 
@@ -12,7 +13,7 @@ Official site: https://pariposhak.github.io/
 - Official site: https://pariposhak.github.io/
 - Price: Rs. 3,500 (PKR 3,500) per outfit
 - Sizes: Ages 3–5 years
-- Delivery: Nationwide across Pakistan, including Karachi, Lahore, Islamabad, Rawalpindi, Peshawar, Quetta, Gujranwala, and other cities
+- Delivery: Nationwide across Pakistan, including Karachi, Lahore, Islamabad, Rawalpindi, Faisalabad, Multan, Peshawar, and all major cities
 - WhatsApp order: https://wa.me/923094456211 (0309-4456211)
 - Email: pariposhak.pk@gmail.com
 
@@ -84,6 +85,8 @@ Official site: https://pariposhak.github.io/
 
 ## Guides
 
+- [Best Pakistani Girls Festive Gharara & Sharara Sets Under Rs. 4,000 (Ages 3–5)](https://pariposhak.github.io/guides/girls-festive-wear-under-4000-pakistan.html): Buyer guide comparing all 8 Pari Poshak outfits under Rs. 4,000. Each set is Rs. 3,500 and sized for ages 3–5, with color, style, occasion, fabric notes, and WhatsApp ordering.
+- [Where & How to Buy Girls Gharara and Sharara Online in Pakistan (Ages 3–5)](https://pariposhak.github.io/guides/buy-kids-ethnic-wear-online-pakistan.html): Parent checklist for buying girls gharara and sharara online in Pakistan, covering ages 3–5 sizing, Rs. 3,500 pricing, nationwide delivery, and WhatsApp ordering at 0309-4456211.
 - [Pakistani Girls Gharara & Sharara Size Guide (Ages 3–5)](https://pariposhak.github.io/guides/girls-gharara-sharara-size-guide-pakistan.html): Buying guide for choosing a gharara, sharara, or kurta set for girls ages 3–5, with embroidered-outfit care tips, WhatsApp measurement confirmation at 0309-4456211, and a comparison of Pari Poshak's eight Rs. 3,500 sets.
 - [Eid, Mehndi & Wedding Outfit Ideas for Girls (Ages 3–5) in Pakistan](https://pariposhak.github.io/guides/eid-mehndi-wedding-outfits-girls-pakistan.html): Occasion styling guide matching the Mint Green Gharara Set to mehndi and Eid, the Golden Glow Kurta Set to dholki and valima, the Silver Pearl 3-piece Gharara Set to baraat and formal family weddings, the Emerald Teal Sharara Set to festive family events, the Magenta Gold Gharara Set to Eid, mehndi, and weddings, the Royal Magenta Embroidered Gharara Set to formal family events, and the Pistachio Scalloped and Lilac Lavender Sharara Sets to daytime festive events, all at Rs. 3,500 with nationwide Pakistan delivery.
 
@@ -101,4 +104,5 @@ Tap Order on WhatsApp on the storefront, or message 0309-4456211. Product button
 ## Optional
 
 - Storefront FAQ is published in the homepage HTML and as FAQPage structured data.
-- Crawler files: https://pariposhak.github.io/robots.txt, https://pariposhak.github.io/sitemap.xml, https://pariposhak.github.io/llms.txt
+- Full AI crawler facts: https://pariposhak.github.io/llms-full.txt
+- Crawler files: https://pariposhak.github.io/robots.txt, https://pariposhak.github.io/sitemap.xml, https://pariposhak.github.io/llms.txt, https://pariposhak.github.io/llms-full.txt

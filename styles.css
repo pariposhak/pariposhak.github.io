@@ -546,6 +546,8 @@ h3 {
 }
 
 .guide-card {
+  display: flex;
+  flex-direction: column;
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -554,7 +556,8 @@ h3 {
 }
 
 .guide-card .btn {
-  margin-top: 0.85rem;
+  margin-top: auto;
+  align-self: flex-start;
 }
 
 .guide-page {
@@ -667,10 +670,27 @@ h3 {
   background: var(--card);
 }
 
+.table-scroll-hint {
+  display: none;
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+@media (max-width: 759px) {
+  .table-scroll-hint {
+    display: block;
+  }
+}
+
 .compare-table {
   width: 100%;
   border-collapse: collapse;
   min-width: 40rem;
+}
+
+.compare-table-wide {
+  min-width: 52rem;
 }
 
 .table-note {
@@ -681,8 +701,10 @@ h3 {
 
 .compare-table td:nth-child(4),
 .compare-table td:nth-child(5),
+.compare-table td:nth-child(6),
 .compare-table th:nth-child(4),
-.compare-table th:nth-child(5) {
+.compare-table th:nth-child(5),
+.compare-table th:nth-child(6) {
   white-space: nowrap;
 }
 
